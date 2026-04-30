@@ -1,0 +1,7 @@
+streamlit
+openai-whisper
+google-generativeai
+fpdf2
+xhtml2pdf
+markdown
+imageio-ffmpeg
